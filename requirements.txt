@@ -1,0 +1,25 @@
+# --- Core App Framework ---
+streamlit==1.38.0
+
+# --- PDF Parsing ---
+pdfplumber==0.11.4
+PyPDF2==3.0.1
+
+# --- NLP ---
+spacy==3.7.5
+
+# --- Data Handling ---
+pandas==2.2.2
+numpy==1.26.4
+
+# --- Machine Learning (used for TF-IDF based JD similarity) ---
+scikit-learn==1.5.1
+
+# --- Visualization ---
+plotly==5.23.0
+
+# --- Misc Utilities ---
+regex==2024.7.24
+
+# NOTE: After installing requirements, download the spaCy English model with:
+#   python -m spacy download en_core_web_sm

@@ -1,0 +1,48 @@
+{
+  "Programming Languages": [
+    "python", "java", "c++", "c", "c#", "javascript", "typescript",
+    "go", "golang", "rust", "kotlin", "swift", "php", "ruby", "r",
+    "scala", "matlab", "sql", "bash", "shell scripting"
+  ],
+  "Web Development": [
+    "html", "css", "react", "reactjs", "angular", "vue", "vuejs",
+    "node.js", "nodejs", "express.js", "django", "flask", "fastapi",
+    "next.js", "bootstrap", "tailwind css", "rest api", "graphql",
+    "web sockets", "jquery"
+  ],
+  "Databases": [
+    "mysql", "postgresql", "mongodb", "sqlite", "oracle", "redis",
+    "cassandra", "firebase", "dynamodb", "mariadb", "elasticsearch"
+  ],
+  "Data Science & Machine Learning": [
+    "machine learning", "deep learning", "nlp", "natural language processing",
+    "computer vision", "pandas", "numpy", "scikit-learn", "sklearn",
+    "tensorflow", "keras", "pytorch", "opencv", "data analysis",
+    "data visualization", "matplotlib", "seaborn", "power bi", "tableau",
+    "statistics", "regression", "classification", "clustering",
+    "feature engineering", "spacy", "nltk", "xgboost", "time series analysis"
+  ],
+  "Cloud & DevOps": [
+    "aws", "azure", "gcp", "google cloud", "docker", "kubernetes",
+    "jenkins", "ci/cd", "terraform", "ansible", "linux", "git", "github",
+    "gitlab", "bitbucket", "nginx", "apache", "cloud computing"
+  ],
+  "Software Engineering Practices": [
+    "data structures", "algorithms", "object oriented programming", "oop",
+    "system design", "design patterns", "agile", "scrum", "unit testing",
+    "test driven development", "tdd", "microservices", "api development",
+    "version control", "debugging", "software development life cycle", "sdlc"
+  ],
+  "Mobile Development": [
+    "android", "ios", "flutter", "react native", "swift ui", "xamarin"
+  ],
+  "Tools & Platforms": [
+    "jira", "postman", "vs code", "intellij", "eclipse", "figma",
+    "excel", "google sheets", "jupyter notebook", "colab", "vscode"
+  ],
+  "Soft Skills": [
+    "leadership", "communication", "teamwork", "problem solving",
+    "critical thinking", "time management", "collaboration",
+    "adaptability", "project management"
+  ]
+}

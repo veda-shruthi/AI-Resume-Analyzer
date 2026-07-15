@@ -1,0 +1,121 @@
+/*
+  style.css
+  ---------
+  Custom theme for AI Resume Analyzer.
+
+  Palette (deliberately not the default Streamlit red/purple, and not
+  the generic AI-tool cream+terracotta look either — this is meant to
+  read as "recruiting/ATS software", so it leans into a navy + teal
+  professional palette similar to tools like LinkedIn/Greenhouse):
+
+    --navy       #1A2E44   headings, primary text accents
+    --teal       #2E8B57   success / strong score
+    --amber      #D4A017   moderate score / warnings
+    --red        #C0392B   weak score / errors
+    --slate-bg   #F7F9FB   page background
+    --card-bg    #FFFFFF   card surfaces
+*/
+
+:root {
+    --navy: #1A2E44;
+    --teal: #2E8B57;
+    --amber: #D4A017;
+    --red: #C0392B;
+    --slate-bg: #F7F9FB;
+    --card-bg: #FFFFFF;
+}
+
+/* Overall app background */
+.stApp {
+    background-color: var(--slate-bg);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: var(--navy);
+}
+section[data-testid="stSidebar"] * {
+    color: #F0F4F8 !important;
+}
+section[data-testid="stSidebar"] .stRadio label {
+    font-size: 0.95rem;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background-color: var(--card-bg);
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 12px 16px;
+}
+
+/* Suggestion cards */
+.suggestion-card {
+    background-color: #ECF7F0;
+    border-left: 4px solid var(--teal);
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    font-size: 0.92rem;
+    color: #1F2937;
+}
+
+/* Empty state placeholder */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #6B7280;
+    font-size: 1.05rem;
+    background-color: var(--card-bg);
+    border: 1px dashed #CBD5E1;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: var(--navy);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 8px 20px;
+    font-weight: 600;
+}
+.stButton > button:hover {
+    background-color: var(--teal);
+    color: white;
+}
+
+/* Code-style skill chips (inline code rendered by st.markdown) */
+code {
+    background-color: #EEF2F6;
+    color: var(--navy);
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    border: 1px solid #DCE4EC;
+}
+
+/* Expander */
+details {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+}
+/* Fix About page text visibility */
+.stMarkdown p,
+.stMarkdown li,
+.stMarkdown strong,
+.stMarkdown em,
+.stMarkdown h1,
+.stMarkdown h2,
+.stMarkdown h3,
+.stMarkdown h4 {
+    color: #1F2937 !important;
+}
